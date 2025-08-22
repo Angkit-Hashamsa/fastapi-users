@@ -1,1 +1,68 @@
-venv
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.egg
+*.egg-info/
+*.log
+*.pot
+*.pyc
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+.python-version
+
+# ======================
+# IDE / Editors
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# Alembic
+# ======================
+alembic/__pycache__/
+alembic/*.pyc
+
+# DO NOT ignore migration scripts!
+# Keep this so database schema changes are versioned
+# alembic/versions/*.py  <-- should be committed!
+
+# ======================
+# FastAPI / Logs
+# ======================
+*.db
+*.sqlite3
+*.log
+*.pid
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Environment / secrets
+# ======================
+.env
+.env.*
+*.bak
+!.env.example
